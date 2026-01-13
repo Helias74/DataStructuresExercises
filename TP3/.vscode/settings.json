@@ -1,0 +1,9 @@
+{
+    "chat.disableAIFeatures": true,
+    "files.associations": {
+        "*.dbclient-js": "javascript",
+        "cassert": "cpp",
+        "locale": "cpp",
+        "iostream": "cpp"
+    }
+}
